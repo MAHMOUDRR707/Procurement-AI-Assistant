@@ -1,0 +1,9 @@
+python-dotenv
+pydantic
+pymongo
+langchain-openai
+langchain
+streamlit
+pandas
+groq
+pyyaml 

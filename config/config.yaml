@@ -1,0 +1,26 @@
+app:
+  env: "dev"
+  log_level: INFO
+
+
+llm:
+  provider: ${LLM_PROVIDER}
+  api_key: ${GROQ_API_KEY}
+  temperature: 0
+  model_name: ${MODEL_NAME}
+
+
+mongo:
+  uri: mongodb://${MONGO_ROOT_USERNAME}:${MONGO_ROOT_PASSWORD}@localhost:${MONGO_PORT:8006}/
+  db: ${MONGO_DB_NAME:ca_procurement}
+  collection: ${MONGO_DB_COLL:purchases}
+  options:
+    authSource: admin
+
+schema:
+  date_field: ${DATE_FIELD:Creation Date}
+  amount_field: ${AMOUNT_FIELD:Total Price}
+  desc_field: ${DESC_FIELD:Item Description}
+  vendor_field: ${VENDOR_FIELD:Supplier Name}
+  date_format: ${DATE_FORMAT:%m/%d/%Y}
+  currency_symbol: ${CURRENCY_SYMBOL:$}
