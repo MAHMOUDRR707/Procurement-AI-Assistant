@@ -31,5 +31,5 @@ Thumbs.db
 htmlcov/
 
 # Data (if large)
- data/*.csv
+data/*.csv
 
