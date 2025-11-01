@@ -26,7 +26,7 @@ An AI-powered conversational assistant that helps procurement professionals quer
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/MAHMOUDRR707/Procurement-AI-Assistant.git
 cd task
 ```
 
@@ -55,8 +55,10 @@ VENDOR_FIELD=Supplier Name
 DATE_FORMAT=%m/%d/%Y
 CURRENCY_SYMBOL=$
 ```
+## 3. Download the data 
+ Download csv file from `Kaggle` and put it in data directory with name `PURCHASEORDERDATAEXTRACT2012-2015_0.csv`
 
-### 3. Start MongoDB and Import Data
+### 4. Start MongoDB and Import Data
 
 ```bash
 chmod +x start.sh
